@@ -1,0 +1,33 @@
+{
+  "nextId": 3,
+  "tariff": {
+    "minimumPrice": 79000,
+    "pricePerMeter": 6500,
+    "pricePerPillar": 20000
+  },
+  "quotes": [
+    {
+      "customerName": "Ana Pérez",
+      "spaces": [
+        {
+          "lengthM": 2.3,
+          "widthM": 2.7
+        },
+        {
+          "lengthM": 99.91,
+          "widthM": 5.5
+        }
+      ],
+      "pillars": 0,
+      "linearMeters": 220.82,
+      "price": 1435330,
+      "tariff": {
+        "minimumPrice": 79000,
+        "pricePerMeter": 6500,
+        "pricePerPillar": 20000
+      },
+      "createdAt": "2026-12-28T21:53:52.500Z",
+      "id": 2
+    }
+  ]
+}

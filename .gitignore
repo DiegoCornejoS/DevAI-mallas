@@ -1,7 +1,0 @@
-node_modules/
-dist/
-.env
-.env.*
-*.log
-.DS_Store
-backend/data/store.test.json
